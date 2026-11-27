@@ -147,7 +147,7 @@ function buildOrderMessage(supplierName, lowItems, barName) {
     ...lines,
     '',
     'Grazie, fatemi sapere conferma e tempi di consegna.'].join('\n');
-
+}
 export default function App() {
   const [barName, setBarName] = useState('Cocktail Bar 2027');
   const [items, setItems] = useState(() => {
