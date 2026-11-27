@@ -70,10 +70,10 @@ const INITIAL_ITEMS = [
   { id: 35, name: 'Pompelmo Rosa', category: 'Soft Drink', minStock: 3, stock: 5, unitCost: 0, supplier: 'Fornitore Soft & Acque' },
 
   // 7. Acque (4)
-  { id: 36, name: 'Acqua Naturale Grande', category: 'Acque', minStock: 3, stock: 12, unitCost: 0, supplier: 'Fornitore Soft & Acque' },
-  { id: 37, name: 'Acqua Naturale Piccola', category: 'Acque', minStock: 3, stock: 10, unitCost: 0, supplier: 'Fornitore Soft & Acque' },
-  { id: 38, name: 'Acqua Frizzante Grande', category: 'Acque', minStock: 3, stock: 12, unitCost: 0, supplier: 'Fornitore Soft & Acque' },
-  { id: 39, name: 'Acqua Frizzante Piccola', category: 'Acque', minStock: 3, stock: 10, unitCost: 0, supplier: 'Fornitore Soft & Acque' },
+  { id: 36, name: 'Acqua Naturale 0.75', category: 'Acque', minStock: 3, stock: 12, unitCost: 0, supplier: 'Fornitore Soft & Acque' },
+  { id: 37, name: 'Acqua Naturale 0.50', category: 'Acque', minStock: 3, stock: 10, unitCost: 0, supplier: 'Fornitore Soft & Acque' },
+  { id: 38, name: 'Acqua Frizzante 0.75', category: 'Acque', minStock: 3, stock: 12, unitCost: 0, supplier: 'Fornitore Soft & Acque' },
+  { id: 39, name: 'Acqua Frizzante 0.50', category: 'Acque', minStock: 3, stock: 10, unitCost: 0, supplier: 'Fornitore Soft & Acque' },
 
   // 8. Succhi (4)
   { id: 40, name: 'Succo Arancia', category: 'Succhi', minStock: 3, stock: 6, unitCost: 0, supplier: 'Fornitore Soft & Acque' },
