@@ -114,7 +114,7 @@ const INITIAL_ITEMS = [
   { id: 71, name: 'Liquori & Amari Premium 2', category: 'Liquori & Amari Premium', minStock: 1, stock: 2, unitCost: 0, supplier: 'Fornitore Premium & Vini' },
 
   // 13. Vini (7)
-  { id: 72, name: 'Vino Bianco 1', category: 'Vini', minStock: 6, stock: 8, unitCost: 0, supplier: 'Fornitore Premium & Vini' },
+  { id: 72, name: 'Grechetto', category: 'Vini', minStock: 6, stock: 8, unitCost: 0, supplier: 'Fornitore Premium & Vini' },
   { id: 73, name: 'Vino Bianco 2', category: 'Vini', minStock: 6, stock: 8, unitCost: 0, supplier: 'Fornitore Premium & Vini' },
   { id: 74, name: 'Vino Rosso 1', category: 'Vini', minStock: 6, stock: 8, unitCost: 0, supplier: 'Fornitore Premium & Vini' },
   { id: 75, name: 'Vino Rosso 2', category: 'Vini', minStock: 6, stock: 8, unitCost: 0, supplier: 'Fornitore Premium & Vini' },
